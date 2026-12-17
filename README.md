@@ -54,42 +54,6 @@ Tool
 - My Role:
 - [Live Demo] | [Source Code]
 
-## Potfolio Structure
-
-Stacy-JOtieno/
-│
-├── backend/
-│   ├── src/
-│   │   └── data/
-|   |   |   └── message.json
-│   ├── server.js
-│   ├── package.json
-│   └── .env
-│
-├── frontend/
-│   ├── public/
-│   │   └── images/
-│   │
-│   ├── src/
-│   │   ├── components/
-│   │   │   ├── Header.jsx
-│   │   │   └── ProjectCard.jsx
-│   │   │
-│   │   ├── data/
-│   │   │   ├── profile.js
-│   │   │   └── projects.js
-│   │   │
-│   │   ├── App.jsx
-│   │   ├── main.jsx
-│   │   └── styles.css
-│   │
-│   ├── index.html
-│   ├── package.json
-│   └── vite.config.js
-│
-├── .gitignore
-└── README.md
-
 ## Experience
 
 ### [Position / Role]
